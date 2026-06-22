@@ -1,0 +1,15 @@
+I Leite 2
+I Pao 1
+I Cafe 3
+P F
+P R
+A Leite
+A Pao
+P F
+A Leite
+I Banana 12
+I Tomate 8
+P F
+X Cafe
+P R
+FIM
